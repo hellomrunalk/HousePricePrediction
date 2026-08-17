@@ -1,3 +1,3 @@
 # House Price Prediction
 
-Machine Learning project for predicting house prices.
+Machine Learning project for accurate house prices prediction.
